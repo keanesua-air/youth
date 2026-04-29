@@ -28,7 +28,7 @@ body {
 }
 
 .app-container {
-    max-width: 480px;
+    max-width: 600px;
     margin: 0 auto;
     min-height: 100vh;
     display: flex;
@@ -447,11 +447,32 @@ h2 {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Desktop optimization */
+/* Responsive Enhancements */
+@media (max-width: 380px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section {
+        height: 35vh;
+    }
+    
+    .glass {
+        padding: 15px;
+    }
+    
+    .detail-item .icon {
+        width: 32px;
+        height: 32px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Tablet and Desktop optimization */
 @media (min-width: 768px) {
     .app-container {
-        max-width: 1000px;
-        padding: 40px;
+        max-width: 900px;
+        padding: 40px 20px;
     }
     
     main {
@@ -462,12 +483,27 @@ h2 {
     }
     
     .hero-section {
-        height: 300px;
+        height: 320px;
         border-radius: var(--radius);
-        margin-bottom: 30px;
+        margin-bottom: 20px;
     }
     
     .info-card {
         margin-top: 0;
+    }
+
+    .about-section {
+        padding: 40px 0;
+    }
+}
+
+/* Landscape Mode / Short Screens */
+@media (max-height: 500px) {
+    .hero-section {
+        height: 50vh;
+    }
+    
+    .modal-content {
+        max-height: 95vh;
     }
 }
